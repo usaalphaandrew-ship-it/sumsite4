@@ -1019,7 +1019,7 @@
       const val = document.getElementById('passcode-input').value;
       const err = document.getElementById('gate-error');
 
-      if (val === AUTH_PASSCODE || val === ALT_PASSCODE) {
+      if (val === AUTH_PASSCODE) {
         sessionStorage.setItem(SESSION_AUTH, "true");
         document.getElementById('gate-screen').style.display = 'none';
         err.style.display = 'none';

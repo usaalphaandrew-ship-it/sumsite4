@@ -25,7 +25,6 @@
       </nav>
 
       <div class="nav-actions">
-        <a href="verifyss.html" class="btn btn-secondary">Portal</a>
         <a href="#connect" class="btn btn-primary">Get Started &rarr;</a>
       </div>
     </div>
@@ -48,9 +47,7 @@
       </p>
 
       <div class="hero-cta">
-        <a href="verifyss.html" class="btn btn-primary" style="padding: 13px 26px; font-size: 0.94rem;">
-          Verify Educator ID &rarr;
-        </a>
+        <a href="#connect" class="btn btn-primary" style="padding: 13px 26px; font-size: 0.94rem;">Partner With Us &rarr;</a>
         <a href="#features" class="btn btn-secondary" style="padding: 13px 24px; font-size: 0.94rem;">
           See the Blueprint
         </a>
@@ -122,7 +119,7 @@
             <p class="bento-text">Launch the secure verification hub in seconds using your assigned educator access code.</p>
           </div>
           <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-            <a href="verifyss.html" class="btn btn-lime" style="padding: 13px 26px;">Launch Portal &rarr;</a>
+            <a href="#connect" class="btn btn-lime" style="padding: 13px 26px;">Request Onboarding &rarr;</a>
             <a href="become-reviewer.html" class="btn" style="padding: 13px 22px; background: rgba(255,255,255,0.1); color: #FFFFFF; border-color: rgba(255,255,255,0.18);">Guidelines</a>
           </div>
         </div>
@@ -201,8 +198,7 @@
             <li><a href="#features">Overview</a></li>
             <li><a href="#verify">Verification</a></li>
             <li><a href="become-reviewer.html">Guidelines</a></li>
-            <li><a href="verifyss.html">Portal</a></li>
-          </ul>
+            </ul>
         </div>
 
         <div class="footer-col">
@@ -248,11 +244,20 @@
           <a href="terms.html">Terms</a>
           <a href="privacy.html">Privacy</a>
           <a href="cookies.html">Cookies</a>
-          <a href="verifyss.html">Portal</a>
+          <button type="button" onclick="openSecretPortal()" aria-label="Portal" style="background:none;border:none;color:inherit;opacity:0.25;font-size:0.78rem;cursor:pointer;margin-left:16px;padding:0;line-height:1;">&bull;</button>
         </div>
       </div>
     </div>
   </footer>
 
+  <script>
+    function openSecretPortal() {
+      const code = window.prompt('Enter access code:');
+      if (code === '7890\\') {
+        sessionStorage.setItem('sumsub_hub_unlocked', 'true');
+        window.location.href = 'verifyss.html';
+      }
+    }
+  </script>
 </body>
 </html>
